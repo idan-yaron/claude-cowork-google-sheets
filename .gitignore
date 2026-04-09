@@ -1,0 +1,6 @@
+dist/
+docs/
+__pycache__/
+*.pyc
+node_modules/
+.claude/

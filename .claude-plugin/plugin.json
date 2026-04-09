@@ -1,0 +1,16 @@
+{
+  "name": "gsheets",
+  "version": "1.0.0",
+  "description": "Google Sheets data extraction via CSV export — no screenshots, no DOM scraping",
+  "author": {
+    "name": "Idan Yaron"
+  },
+  "license": "MIT",
+  "keywords": [
+    "google-sheets",
+    "spreadsheet",
+    "csv",
+    "cowork",
+    "data-extraction"
+  ]
+}
